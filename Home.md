@@ -13,5 +13,5 @@ Puzzle supports multiple languages but for this guide we will be using Java!
 3. allow you're IDE to setup the project, after you can run PuzzleLoader [runClient] in Gradle.
 
 ## Need More guidance?
-for more guidance on setup your project go to []().
-for advanced guidance go to []().
+* for more guidance on setup your project go to []().
+* advanced guidance go to []().
