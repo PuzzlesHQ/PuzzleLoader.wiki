@@ -14,4 +14,4 @@ Puzzle supports multiple languages but for this guide we will be using Java!
 
 ## Need More guidance?
 * for more guidance on setup your project go to [How-to-setup-your-mod](https://github.com/PuzzleLoader/PuzzleLoader/wiki/How-to-setup-your-mod!).
-* advanced guidance go to []().
+* guidance for Puzzle's [Advance Features!](https://github.com/PuzzleLoader/PuzzleLoader/wiki/Advance-Features!).
