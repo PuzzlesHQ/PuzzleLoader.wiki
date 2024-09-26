@@ -8,10 +8,10 @@ The best & most easy way is to use [CRLauncher](https://github.com/CRLauncher/CR
 
 ### How do I make an mod with Puzzle?
 Puzzle supports multiple languages but for this guide we will be using Java!
-1. download the ExampleMod from [PuzzleLoader/ExampleMod](https://github.com/PuzzleLoader/ExampleMod/archive/refs/heads/master.zip)
-2. open that with any IDE, We use intellij IDEA.
-3. allow you're IDE to setup the project, after you can run PuzzleLoader [runClient] in Gradle.
+1. Download the ExampleMod from [PuzzleLoader/ExampleMod](https://github.com/PuzzleLoader/ExampleMod/archive/refs/heads/master.zip)
+2. Open that with any IDE, We use intellij IDEA.
+3. Allow you're IDE to setup the project, after you can run PuzzleLoader [runClient] in Gradle.
 
 ## Need More guidance?
-* for more guidance on setup your project go to [How-to-set-up-your-mod](https://github.com/PuzzleLoader/PuzzleLoader/wiki/How-to-set-up-your-mod!).
-* guidance for Puzzle's [Advance Features!](https://github.com/PuzzleLoader/PuzzleLoader/wiki/Advance-Features!).
+* For more guidance on setup your project go to [How-to-set-up-your-mod](https://github.com/PuzzleLoader/PuzzleLoader/wiki/How-to-set-up-your-mod!).
+* Guidance for Puzzle's [Advance Features!](https://github.com/PuzzleLoader/PuzzleLoader/wiki/Advance-Features!).
