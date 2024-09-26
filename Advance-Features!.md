@@ -45,4 +45,4 @@ If an block needs to be tick or store items it best to use an Block Entity
 3. After that just need to register it by use `BlockEntityCreator.registerBlockEntityCreator()`.
 
 ### Commands
-creating an Command is simple `CommandManager.literal("YOURCOMMAND")` use [ExampleMod Command](https://github.com/PuzzleLoader/ExampleMod/blob/master/src/main/java/org/example/exmod/commands/Commands.java) as a guide.
+Creating an Command is simple `CommandManager.literal("YOURCOMMAND")` use [ExampleMod Command](https://github.com/PuzzleLoader/ExampleMod/blob/master/src/main/java/org/example/exmod/commands/Commands.java) as a guide.
